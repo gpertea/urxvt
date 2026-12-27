@@ -46,6 +46,9 @@ and tmux mouse/history integration. These drafts are not implementation approval
   before changes. Use explicit paths, including `git -C rxvt-unicode` for code work.
 - Preserve existing user changes. Keep changes minimal and feature tracks
   independently reviewable. Stage explicit paths in the intended repository.
+- Before Xvfb or GUI tests, follow [daemon isolation](docs/xvfb-daemon-isolation.md).
+  Use a private home and a unique absolute `RXVT_SOCKET` per test display.
+  Never run the user's JWM startup or share a desktop daemon with Xvfb.
 - Define success criteria before implementation; verify with relevant checks.
   Report results, unresolved questions, and tradeoffs without speculation.
 - Keep communication and documentation concise. Use ASCII in generated code and

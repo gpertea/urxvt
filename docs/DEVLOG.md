@@ -2,6 +2,13 @@
 
 Newest entries first. Existing entries are retained as written.
 
+## 2026-12-27  Cross-display terminal loss
+
+- Documented the [Xvfb failure and test safeguards](xvfb-daemon-isolation.md)
+  after reproducing the daemon exit on two disposable displays.
+- Restored the missing listener on gglin `:1`. Verified both desktop sockets
+  remained live after the isolated JWM smoke test. No package or source change.
+
 ## 2026-11-16  Verified Ubuntu 24.04 package without debug symbols
 
 Branches: companion/meta `devel`; managed source `gdev`.

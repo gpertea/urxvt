@@ -5,6 +5,7 @@ Reviewed requirements, investigation results, and workflow material for
 `rxvt-unicode/` checkout.
 
 - [Current status and resuming](STATUS.md)
+- [Prevent Xvfb tests from closing live urxvt terminals](docs/xvfb-daemon-isolation.md)
 - [Development log](docs/DEVLOG.md)
 - [Branch conventions](docs/decisions/001-fork-branches.md)
 - [Recover a tmux pane flooded with mouse reports](docs/tmux-mouse-recovery.md)

@@ -61,6 +61,9 @@ metadata and payload inspection, file checksums, `file`, and `readelf`.
 Checks cover architecture/version, root/utmp permissions, stripped executables,
 absence of debug files and debug links, and embedded source/export provenance.
 
+Before rerunning GUI checks, verify [per-display daemon isolation](xvfb-daemon-isolation.md).
+An inherited `RXVT_SOCKET` can close live terminals at Xvfb teardown.
+
 Extracted `urxvt`, `urxvtd`, and `urxvtc` are copied under the regression
 drivers' build-tree names and verified byte-for-byte against package contents.
 Standalone and daemon copies retain setgid `root:utmp` permissions. A private
